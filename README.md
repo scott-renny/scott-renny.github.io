@@ -59,3 +59,7 @@ The public dashboard is a sanitized portfolio snapshot. Private project names, d
 ## Latest project addition
 
 [COC USB #2 — DFIR and Incident Response](https://scott-renny.github.io/projects/coc-usb2-dfir-toolkit.html) adds guided investigations, Python/PowerShell acquired-evidence workflows, case logs, verified handoff and controlled generated-log retention. Source edition and a build journal are published alongside the existing USB #1 project. Latest installation is read-back verified; 128 local tests passed. Real-evidence, GUI/live-query/lab acceptance remains scoped.
+
+## Latest certification milestone
+
+AWS Certified Cloud Practitioner (CLF-C02), passed October 24, 2026, is listed on the credentials page and résumé, with an exam journal entry linked from the homepage and journal index. No score, credential ID, expiry date or public verification URL is inferred. Add the official verification link when available.
