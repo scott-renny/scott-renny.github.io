@@ -37,7 +37,7 @@
 
 <h2>Applications and virtualization</h2>
 <p>I installed the first workstation tools, including Slack, ChatGPT Desktop, Visual Studio Code, Git, GitHub CLI, VLC, Discord, OBS, LibreOffice, Flameshot, Nmap/Zenmap, AWS CLI, Azure CLI, Tailscale, Claude Desktop and Claude Code, OpenRGB, Timeshift, and Virtual Machine Manager with QEMU/KVM. I installed these during the first setup sessions; some planned applications still need to be checked.</p>
-<p>Two installer choices needed correction: Slack was initially approached with an RPM package on a Debian-based system, so I switched to the DEB package; I first selected the VS Code tarball, then installed the official DEB package. The final application installs completed. I haven’t confirmed the install status of several other apps I considered.</p>
+<p>I first downloaded Slack as an RPM, which doesn’t work on Mint, so I downloaded the DEB instead. I also chose the VS Code tarball at first, then installed the official DEB. I haven’t confirmed the install status of several other apps I considered.</p>
 <p>Virtual Machine Manager could not connect to QEMU/KVM even though <code>libvirtd</code> was active. My account was missing the <code>libvirt</code> and <code>kvm</code> groups. I added it to both and restarted. The connection worked after that, but I haven’t created a VM yet.</p>
 
 <h2>Correcting the first backup configuration</h2>
@@ -46,8 +46,8 @@
 
 <h2>Displays, desktop, and login screen</h2>
 <p>I moved from a single display to two 1920×1080 monitors at 60 Hz, arranged with HDMI-1 on the left and HDMI-0 on the right. I set the right-hand display as primary and applied the DARKSTAR desktop theme, wallpaper, icons, taskbars, clock, and a screenshot shortcut. The login screen and lock screen use separate images.</p>
-<p>The LightDM login wallpaper initially appeared on the wrong displays. I backed up the LightDM configuration, then added a persistent initialization script to correct the monitor order while preserving the NVIDIA configuration. Restarting the display manager and rebooting both showed the intended order. A dated backup was retained for rollback.</p>
-<p>For power settings, the graphical controls did not offer “Never,” so I set the display/power timeout to 15 minutes. Early screenshot attempts failed twice; a later capture succeeded, but the precise cause of the failed attempts was not established in the notes.</p>
+<p>The LightDM login wallpaper initially appeared on the wrong displays. I backed up the LightDM configuration, then added a persistent initialization script to correct the monitor order while preserving the NVIDIA configuration. Restarting the display manager and rebooting both showed the intended order. I kept a dated backup in case I needed to undo the LightDM change.</p>
+<p>The power settings didn’t offer “Never,” so I set the display timeout to 15 minutes. I tried the screenshot shortcut twice and it failed. I got a screenshot later, but I didn’t write down what changed.</p>
 
 <h2>RGB control limits</h2>
 <p>I installed OpenRGB as an AppImage, added its udev rules, reloaded the rules, and detected the two Corsair memory modules and the MSI Mystic Light controller. I could save a persistent red profile for the supported devices. I couldn’t control the case-fan lights through OpenRGB. When I tried setting a color, the lights went out, but the fans kept spinning. I couldn’t get the lights working again through OpenRGB.</p>
