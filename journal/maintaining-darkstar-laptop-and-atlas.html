@@ -32,7 +32,7 @@
 <p>Nextcloud reported 34.0.6 with maintenance mode off and no database upgrade pending. Pi-hole reported that blocking was enabled, and the final DNS lookup returned an answer. The closeout showed 21 expected containers running, seven reporting healthy, and zero failed systemd units. I also checked that the storage mount guard passed.</p>
 
 <h2>What I left open</h2>
-<p>The external drive was 97% full, with 111 GiB free. The mount guard tells me the required storage is mounted. I still don’t have a complete disk-integrity check or an independent backup and restore test for that data.</p>
+<p>The external drive was 97% full, with 111 GiB free. The mount guard tells me the required storage is mounted. I still don’t have a complete disk-integrity check or an independent backup and restore test for that data. I’m planning to move Atlas’s services and data to a new system. Until that move is complete, I still need to watch the free space on the old drive and verify that I can recover the data.</p>
 <p>OmniRoute restarted on 3.8.54, but npm still reported 16 dependency findings, six rated high. I left those for targeted review. The major n8n and npm upgrades, Zeek, and firmware work are separate changes.</p>
 <p>Those checks gave me enough evidence to close the SSH session with Atlas running. For the next maintenance window, I still have the storage and recovery work to deal with, along with the updates I deferred.</p>
 
