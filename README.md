@@ -63,3 +63,7 @@ The public dashboard is a sanitized portfolio snapshot. Private project names, d
 ## Latest certification milestone
 
 AWS Certified Cloud Practitioner (CLF-C02), passed October 24, 2026, is listed on the credentials page and résumé, with an exam journal entry linked from the homepage and journal index. No score, credential ID, expiry date or public verification URL is inferred. Add the official verification link when available.
+
+## Portfolio update standard
+
+The portfolio, engineering dashboard and journal are primary companion views. For each meaningful engineering or credential update, review all three for consistent status, evidence links and public-safe wording. Keep historical records intact; distinguish planned work from validated outcomes. Verify navigation and deployment after changes.
