@@ -2,8 +2,8 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://scott-renny.github.io/ai-job-search/</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://scott-renny.github.io/certifications/</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://scott-renny.github.io/dashboard/</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://scott-renny.github.io/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://scott-renny.github.io/dashboard/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://scott-renny.github.io/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://scott-renny.github.io/journal/building-a-certification-lifecycle-manager.html</loc><lastmod>2026-10-10</lastmod></url>
   <url><loc>https://scott-renny.github.io/journal/building-a-cybersecurity-news-pipeline-with-n8n.html</loc><lastmod>2026-10-10</lastmod></url>
   <url><loc>https://scott-renny.github.io/journal/building-a-modern-active-directory-lab.html</loc><lastmod>2026-10-10</lastmod></url>
@@ -18,14 +18,14 @@
   <url><loc>https://scott-renny.github.io/journal/finishing-project-atlas-v1.html</loc><lastmod>2026-10-10</lastmod></url>
   <url><loc>https://scott-renny.github.io/journal/hardening-active-directory-before-the-attack.html</loc><lastmod>2026-10-10</lastmod></url>
   <url><loc>https://scott-renny.github.io/journal/hardening-my-own-endpoints.html</loc><lastmod>2026-10-10</lastmod></url>
-  <url><loc>https://scott-renny.github.io/journal/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://scott-renny.github.io/journal/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://scott-renny.github.io/journal/why-im-building-a-home-coc.html</loc><lastmod>2026-10-10</lastmod></url>
   <url><loc>https://scott-renny.github.io/resume/</loc><lastmod>2026-12-13</lastmod></url>
 <url><loc>https://scott-renny.github.io/journal/building-a-safe-usb-technician-toolkit.html</loc><lastmod>2026-10-13</lastmod></url>
 <url><loc>https://scott-renny.github.io/projects/coc-usb-technician-toolkit.html</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://scott-renny.github.io/journal/earning-the-aws-certified-cloud-practitioner.html</loc><lastmod>2026-10-24</lastmod></url>
-  <url><loc>https://scott-renny.github.io/journal/darkstar-main-01-beyond-the-build.html</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://scott-renny.github.io/journal/building-a-local-multi-cloud-lab.html</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://scott-renny.github.io/journal/darkstar-main-01-beyond-the-build.html</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://scott-renny.github.io/journal/building-a-local-multi-cloud-lab.html</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://scott-renny.github.io/journal/building-a-dfir-workflow-on-a-usb.html</loc></url>
   <url><loc>https://scott-renny.github.io/journal/building-darkstar-main-01.html</loc></url>
   <url><loc>https://scott-renny.github.io/journal/legacy-windows-workstation-migration.html</loc></url>
@@ -34,5 +34,6 @@
   <url><loc>https://scott-renny.github.io/journal/planning-the-darkstar-expansion-before-deployment.html</loc></url>
   <url><loc>https://scott-renny.github.io/journal/renaming-darkstar-lt-01.html</loc></url>
   <url><loc>https://scott-renny.github.io/projects/coc-usb2-dfir-toolkit.html</loc></url>
-  <url><loc>https://scott-renny.github.io/governance/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://scott-renny.github.io/governance/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://scott-renny.github.io/journal/planning-disaster-recovery-before-backups.html</loc><lastmod>2026-12-14</lastmod></url>
 </urlset>
