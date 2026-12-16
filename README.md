@@ -67,3 +67,7 @@ AWS Certified Cloud Practitioner (CLF-C02), passed October 24, 2026, is listed o
 ## Portfolio update standard
 
 The portfolio, engineering dashboard and journal are primary companion views. For each meaningful engineering or credential update, review all three for consistent status, evidence links and public-safe wording. Keep historical records intact; distinguish planned work from validated outcomes. Verify navigation and deployment after changes.
+
+## December 16 engineering planning update
+
+[Journal](https://scott-renny.github.io/journal/consolidating-darkstar-engineering-labs.html) and [workstreams](https://github.com/scott-renny/darkstar-labs/blob/main/docs/engineering-workstreams.md) document the consolidated learning plan. No new runtime acceptance is claimed.
