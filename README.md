@@ -71,3 +71,6 @@ The portfolio, engineering dashboard and journal are primary companion views. Fo
 ## December 16 engineering planning update
 
 [Journal](https://scott-renny.github.io/journal/consolidating-darkstar-engineering-labs.html) and [workstreams](https://github.com/scott-renny/darkstar-labs/blob/main/docs/engineering-workstreams.md) document the consolidated learning plan. No new runtime acceptance is claimed.
+
+## December 17 OSINT case
+[Beyond the Connection](https://scott-renny.github.io/journal/beyond-the-connection.html) documents recruitment verification, evidence handling and case closure. Fraud remains unconfirmed.
