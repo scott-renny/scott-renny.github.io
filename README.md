@@ -78,3 +78,7 @@ The portfolio, engineering dashboard and journal are primary companion views. Fo
 ## December 17 planned AI-assisted SOC integration
 
 [Integration plan](https://github.com/scott-renny/darkstar-labs/blob/main/docs/ai-assisted-soc.md) consolidates existing security operations, automation and AI labs without adding IDs or claiming implementation. The dashboard, governance page and engineering-workstreams journal addendum reflect the planned status; no new project or live deployment.
+
+## December 18 engineering closeout
+
+[LT-01 maintenance and telemetry journal](https://scott-renny.github.io/journal/validating-darkstar-lt-01-monitoring.html), the public dashboard, portfolio, governance methodology and journal addenda now distinguish verified scoped endpoint results from formal assurance and recovery gates. [Kestra Core OSS assessment](https://github.com/scott-renny/darkstar-labs/blob/main/docs/automation-platform.md) recommends future greenfield orchestration after commissioning; n8n remains active, repository succession deferred. BISHOP is in development; future whole-environment AI SOC platform/host and integration remain unselected. No raw logs or credentials are published.
