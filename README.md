@@ -74,3 +74,7 @@ The portfolio, engineering dashboard and journal are primary companion views. Fo
 
 ## December 17 OSINT case
 [Beyond the Connection](https://scott-renny.github.io/journal/beyond-the-connection.html) documents recruitment verification, evidence handling and case closure. Fraud remains unconfirmed.
+
+## December 17 planned AI-assisted SOC integration
+
+[Integration plan](https://github.com/scott-renny/darkstar-labs/blob/main/docs/ai-assisted-soc.md) consolidates existing security operations, automation and AI labs without adding IDs or claiming implementation. The dashboard, governance page and engineering-workstreams journal addendum reflect the planned status; no new project or live deployment.
