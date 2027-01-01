@@ -58,6 +58,10 @@ The public dashboard is a sanitized portfolio snapshot. Private project names, d
 
 ## Latest project addition
 
+[Pre-production engineering sandbox](https://scott-renny.github.io/journal/building-a-pre-production-engineering-sandbox.html) — December 31, 2026. Restricted supervised acceptance passed: 17/17 stopped-state checks, live dual-stack tests and automatic shutdown on tested runtime deviations. Recovery gates remain open; authoritative evidence is maintained in [DARKSTAR-LABS](https://github.com/scott-renny/darkstar-labs/tree/main/docs/romulus).
+
+### Previous project addition
+
 [COC USB #2 — DFIR and Incident Response](https://scott-renny.github.io/projects/coc-usb2-dfir-toolkit.html) adds guided investigations, Python/PowerShell acquired-evidence workflows, case logs, verified handoff and controlled generated-log retention. Source edition and a build journal are published alongside the existing USB #1 project. Latest installation is read-back verified; 128 local tests passed. Real-evidence, GUI/live-query/lab acceptance remains scoped.
 
 ## Latest certification milestone
