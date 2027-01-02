@@ -15,7 +15,7 @@ The journal already covers workstation commissioning, endpoint monitoring, selec
 
 ## Existing article already covering ROMULUS
 
-**Do not create a second ROMULUS article.** The journal already contains [Building a Pre-Production Engineering Sandbox](../building-a-pre-production-engineering-sandbox.html), published December 31, 2026. It documents the ROMULUS architecture, dual-stack guest tests, host boundary, startup/runtime guard, rollback and restricted acceptance. The dedicated [ROMULUS commissioning record](https://github.com/scott-renny/darkstar-romulus/blob/main/docs/commissioning.md) is linked from that article. Update the existing article only if a material new acceptance milestone warrants an addendum.
+**Do not create a second ROMULUS article.** The journal already contains [Building a Pre-Production Engineering Sandbox](../journal/building-a-pre-production-engineering-sandbox.html), published December 31, 2026. It documents the ROMULUS architecture, dual-stack guest tests, host boundary, startup/runtime guard, rollback and restricted acceptance. The dedicated [ROMULUS commissioning record](https://github.com/scott-renny/darkstar-romulus/blob/main/docs/commissioning.md) is linked from that article. Update the existing article only if a material new acceptance milestone warrants an addendum.
 
 ## Existing entries to update, not duplicate
 
@@ -57,11 +57,11 @@ Routine package updates, contribution-counter maintenance, repository housekeepi
 2. Resolve the WAF observation and benchmark evidence before publication.
 3. Update the existing ClamAV source record's stale opening status before revising its journal narrative.
 4. Reconcile Windows telemetry values against its exact owner record.
-5. The 43-entry illustration rollout has been merged; complete a browser-level live-site check when the deployed GitHub Pages site is accessible. Structural link, SVG, alt-text and responsive CSS checks are complete.
+5. The 43-entry approved photographic/editorial rollout is deployed and the journal index was visually checked. Continue checking accompanying pages without replacing evidence figures.
 
 
-## Journal image correction in progress
+## Journal image rollout complete
 
-The flat-vector illustration set introduced by PR #19 did not match the established journal image style. The correction branch restores the original pre-change image references and captions across all 43 index cards and article lead figures, removes the 43 rejected SVG assets, and preserves technical/evidentiary figures. The disaster-recovery article's added decorative lead figure has been removed because it had no original article-body image. The correction is tracked in the current review branch; do not treat the flat-vector rollout as accepted.
+The approved warm photographic/editorial treatment is published across all 43 journal entries. Existing evidence figures remain intact. Header artwork is deferred for a separate discussion.
 
 See [journal image system and inventory](illustration-system-and-image-inventory.md).

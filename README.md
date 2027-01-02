@@ -48,7 +48,9 @@ DARKSTAR-LABS owns lab definitions, procedures, validation and lab evidence. Ind
 
 ## Latest published engineering record
 
-[Pre-production engineering sandbox](https://scott-renny.github.io/journal/building-a-pre-production-engineering-sandbox.html) — January 1, 2027. Restricted supervised-workload foundation acceptance recorded 17/17 stopped-state checks, dual-stack internal connectivity and automatic shutdown on tested runtime deviations. This is not unrestricted containment or disaster-recovery acceptance; live policy-loss, cold-start recovery and independent backup restoration remain unverified. See the [DARKSTAR-LABS evidence index](https://github.com/scott-renny/darkstar-labs/tree/main/docs/romulus).
+[Bringing an old desktop back to life](https://scott-renny.github.io/journal/bringing-an-old-desktop-back-to-life.html) — January 1, 2027. CMOS replacement restored BIOS access and the existing Windows installation booted; Linux Mint migration remains to be validated.
+
+[Pre-production engineering sandbox](https://scott-renny.github.io/journal/building-a-pre-production-engineering-sandbox.html) — December 31, 2026. Restricted supervised-workload foundation acceptance recorded 17/17 stopped-state checks, dual-stack internal connectivity and automatic shutdown on tested runtime deviations. This is not unrestricted containment or disaster-recovery acceptance; live policy-loss, cold-start recovery and independent backup restoration remain unverified. See the [DARKSTAR-ROMULUS commissioning record](https://github.com/scott-renny/darkstar-romulus/blob/main/docs/commissioning.md).
 
 ## Credentials and development
 
