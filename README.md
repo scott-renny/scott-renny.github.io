@@ -18,7 +18,6 @@ The portfolio documents practical engineering work and the decisions behind it: 
 | [Governance showcase](https://scott-renny.github.io/governance/) | Public GRC methods and sanitized examples |
 | [DARKSTAR-LABS](https://github.com/scott-renny/darkstar-labs) | Authoritative catalogue for lab definitions, procedures and lab evidence |
 | [DARKSTAR-CLOUDS](https://github.com/scott-renny/darkstar-clouds) | Cloud engineering and local multi-cloud learning |
-| [IT Technical Case Studies](https://github.com/scott-renny/it-technical-case-studies) | Private source of record for independent IT support, repairs and migrations; not linked as public evidence |
 
 ## Site structure
 
