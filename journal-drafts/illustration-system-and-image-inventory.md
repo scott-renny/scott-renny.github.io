@@ -1,6 +1,6 @@
 # Journal illustration system
 
-**Status:** Implemented on the review branch; not yet published to the live site.  
+**Status:** Merged into `main` on January 2, 2027 (PR #19; merge commit `0ef21ef`). GitHub Pages live-render verification is not confirmed in this record.  
 **Scope:** 43 currently published journal entries.
 
 ## Art direction
