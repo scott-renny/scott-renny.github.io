@@ -6,7 +6,7 @@ Compared the 43 entries currently listed in `journal/index.html` against recent 
 
 The journal already covers workstation commissioning, endpoint monitoring, selective hardening, Wazuh, Suricata, legacy infrastructure maintenance, cloud labs, automation, hardware authentication, DFIR, certification and early program design. The strongest gaps are newer work that changed the architecture or established a meaningful validation method.
 
-## New article drafts prepared
+## New article draft retained
 
 | Draft | Evidence basis | Publication condition |
 |---|---|---|
@@ -53,17 +53,16 @@ Routine package updates, contribution-counter maintenance, repository housekeepi
 
 ## Next sequence
 
-1. Review the three article drafts against the authoritative operational records.
+1. Review the retained WAF draft against authoritative operational records.
 2. Resolve the WAF observation and benchmark evidence before publication.
 3. Update the existing ClamAV source record's stale opening status before revising its journal narrative.
 4. Reconcile Windows telemetry values against its exact owner record.
-5. Finalize the complete illustration inventory only after new entries and article updates are settled.
-6. Publish through a reviewed site change, then validate index filtering, internal links, images, metadata and mobile layout.
+5. The 43-entry illustration rollout has been merged; complete a browser-level live-site check when the deployed GitHub Pages site is accessible. Structural link, SVG, alt-text and responsive CSS checks are complete.
 
 
-## Illustration work completed on the review branch
+## Illustration work merged to main
 
-The approved illustration approach has now been applied to the 43 currently published entries:
+The approved illustration approach has now been applied to the 43 currently published entries and merged to `main` through [PR #19](https://github.com/scott-renny/scott-renny.github.io/pull/19) (merge commit `0ef21ef`):
 
 - 43 distinct 16:9 SVG editorial illustrations were created under `assets/images/journal/`.
 - All 43 journal index cards now reference their own article-specific illustration; no thumbnail asset is shared between entries.
@@ -71,6 +70,6 @@ The approved illustration approach has now been applied to the 43 currently publ
 - The existing ROMULUS technical architecture/acceptance diagram was preserved; its new editorial illustration is separate.
 - The disaster recovery article received a lead illustration in the article body where none previously existed.
 - Existing source-rendered/evidentiary diagrams were preserved rather than replaced with decorative art.
-- The live `main` branch is unchanged; the changes are held for review in PR #19.
+- The `main` branch now contains the rollout. The PR is merged; the site-level browser render check remains unconfirmed.
 
-See [illustration system and image inventory](illustration-system-and-image-inventory.md). The two proposed article drafts (WAF and AI-assisted security validation) are not included in the 43-image set; add their illustrations only after the article text is accepted. The existing ROMULUS article is not to be duplicated.
+See [illustration system and image inventory](illustration-system-and-image-inventory.md). The WAF article remains an unpublished draft pending verification of the January 1 production observation. AI-assisted security validation is an addendum to the existing engineering-planning article, not a separate draft. The existing ROMULUS article is not to be duplicated.
