@@ -11,8 +11,11 @@ The journal already covers workstation commissioning, endpoint monitoring, selec
 | Draft | Evidence basis | Publication condition |
 |---|---|---|
 | WAF runtime modernization | DARKSTAR-GRC WAF preparation/acceptance gates and owner-provided test records | Reconcile the 24-hour observation outcome and exact final test/benchmark artifacts. No full-capacity or enforcement claim. |
-| ROMULUS virtualization and network containment | DARKSTAR-ROMULUS commissioning and networking records | Ready for editorial review; preserve restricted supervised-workload scope and open recovery gates. |
-| AI-assisted security validation methodology | DARKSTAR-LABS AI-assisted SOC plan and DARKSTAR-GRC assurance review | Ready as a planning/methodology article; do not imply a completed penetration test or deployed autonomous platform. |
+| AI-assisted security validation methodology | DARKSTAR-LABS AI-assisted SOC plan and DARKSTAR-GRC assurance review | This would be a standalone expansion of the existing December 16–18 AI-assisted SOC planning addenda, not a first mention. Keep it a planning/methodology article; do not imply a completed penetration test or deployed autonomous platform. |
+
+## Existing article already covering ROMULUS
+
+**Do not create a second ROMULUS article.** The journal already contains [Building a Pre-Production Engineering Sandbox](../building-a-pre-production-engineering-sandbox.html), published December 31, 2026. It documents the ROMULUS architecture, dual-stack guest tests, host boundary, startup/runtime guard, rollback and restricted acceptance. The dedicated [ROMULUS commissioning record](https://github.com/scott-renny/darkstar-romulus/blob/main/docs/commissioning.md) is linked from that article. Update the existing article only if a material new acceptance milestone warrants an addendum.
 
 ## Existing entries to update, not duplicate
 
