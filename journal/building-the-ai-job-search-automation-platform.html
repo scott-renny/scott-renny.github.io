@@ -23,6 +23,7 @@
   <p>I wanted to bring real production-engineering discipline to that problem instead: checkpointing, provider fallback, least privilege, automated testing — the same standards I try to hold my infrastructure work to, applied to my own career.</p>
 
   <h2>What I built</h2>
+  <p>I started with the MIT-licensed <a href="https://github.com/ai-job-search-dev/ai-job-search">AI Job Search framework</a> initiated by Mads Lorentzen and its contributors. My work added the production automation, reliability and security-engineering layer described here.</p>
 
   <p>The platform discovers postings, deduplicates them against persistent state, filters them through deterministic eligibility rules before any AI call is made, scores the survivors for fit with an LLM, and generates tailored application content from my own verified background — a pattern I call <strong>Grounded Application Document Generation</strong>. Generation is explicitly constrained to that verified information and passes through an independent AI reviewer pass before anything is finalized. It's a disciplined process-and-review safeguard, not a claim that fabrication is technically impossible, and not a deterministic fact-checker.</p>
 
