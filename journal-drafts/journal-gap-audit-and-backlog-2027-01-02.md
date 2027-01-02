@@ -1,0 +1,58 @@
+# Journal coverage audit and backlog — 2 January 2027
+
+## Scope and method
+
+Compared the 43 entries currently listed in `journal/index.html` against recent DARKSTAR engineering work and the available public engineering records in DARKSTAR-LABS, DARKSTAR-ROMULUS, DARKSTAR-GRC and the workstation repository. This is a documentary reconciliation, not an independent verification of raw production artifacts. Existing journal URLs and published content are retained.
+
+The journal already covers workstation commissioning, endpoint monitoring, selective hardening, Wazuh, Suricata, legacy infrastructure maintenance, cloud labs, automation, hardware authentication, DFIR, certification and early program design. The strongest gaps are newer work that changed the architecture or established a meaningful validation method.
+
+## New article drafts prepared
+
+| Draft | Evidence basis | Publication condition |
+|---|---|---|
+| WAF runtime modernization | DARKSTAR-GRC WAF preparation/acceptance gates and owner-provided test records | Reconcile the 24-hour observation outcome and exact final test/benchmark artifacts. No full-capacity or enforcement claim. |
+| ROMULUS virtualization and network containment | DARKSTAR-ROMULUS commissioning and networking records | Ready for editorial review; preserve restricted supervised-workload scope and open recovery gates. |
+| AI-assisted security validation methodology | DARKSTAR-LABS AI-assisted SOC plan and DARKSTAR-GRC assurance review | Ready as a planning/methodology article; do not imply a completed penetration test or deployed autonomous platform. |
+
+## Existing entries to update, not duplicate
+
+1. **Security Hardening: Proving the Controls, Not Just Installing Them** — add the December 27–28 security maintenance closeout and accurately retain the distinction between bounded technical tests and formal assurance.
+2. **Linux Endpoint Hardening** — reconcile ClamAV local detection, Wazuh central correlation, scanner startup and remaining coverage/retention/recovery limits. The current ClamAV preparation document's opening status is stale relative to later sections; update the source record first or clearly point to the later accepted evidence.
+3. **Windows Endpoint Monitoring** — add the final event-log retention and collection evidence only after verifying the owning operational record. Keep the 64 historical / 3 fresh event observation, zero observed replay and configured log sizes within its actual test scope.
+4. **Bringing an Old Desktop Back to Life** — update only after the Linux Mint installation and post-install validation are complete; separate CMOS/BIOS recovery from later operating-system migration.
+5. **Planning the DARKSTAR Expansion** — update ARES only after the revised three-mini-PC design has a stable, approved role allocation. The current public ARES README still describes two M900 Tiny hypervisors and is stale relative to the new three-device planning; do not represent planned hardware as commissioned.
+
+## Additional future articles — create only after implementation or meaningful acceptance
+
+| Candidate | Trigger |
+|---|---|
+| ARES: designing and commissioning a three-node attack/defence range | Hardware received, roles finalized, isolation and baseline validated |
+| Cloud labs: live provider engineering | A substantive AWS/Azure/GCP implementation and validation is complete |
+| Home Assistant: local household automation | A first integration is working and security boundaries are documented |
+| Actual Budget: private finance workflow | Application deployed and initial category/account structure validated; no private financial data in public journal |
+| Disaster recovery: proving the recovery objectives | Independent backup and restoration actually tested with measured results |
+| Kestra automation | Runtime commissioned and meaningful workflows implemented |
+| Mobile security baseline | Specific device hardening and validation completed |
+
+## Work that should remain in project records or private governance records
+
+Routine package updates, contribution-counter maintenance, repository housekeeping, individual app installations and personal financial details do not need standalone public journal entries. Use project changelogs, commissioning records, private registers or operational notes unless the work produces a distinct engineering lesson or reusable case study.
+
+## Portfolio and publication principles
+
+- Preserve first-person engineering narrative and technical depth.
+- Distinguish implemented, tested, planned, deferred and rolled-back work.
+- State test scope and limitations beside results.
+- Do not turn test counts into broad security or compliance claims.
+- Keep internal identifiers in GitHub and the journal where useful; LinkedIn disclosure remains separately restricted by the owner's preference.
+- Preserve existing URLs and cross-links.
+- New journal artwork follows the approved consistent editorial illustration approach; existing technical diagrams and evidentiary screenshots remain intact.
+
+## Next sequence
+
+1. Review the three article drafts against the authoritative operational records.
+2. Resolve the WAF observation and benchmark evidence before publication.
+3. Update the existing ClamAV source record's stale opening status before revising its journal narrative.
+4. Reconcile Windows telemetry values against its exact owner record.
+5. Finalize the complete illustration inventory only after new entries and article updates are settled.
+6. Publish through a reviewed site change, then validate index filtering, internal links, images, metadata and mobile layout.
