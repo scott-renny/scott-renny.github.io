@@ -36,4 +36,4 @@ Assets live under `assets/images/journal/` and use the matching article slug, fo
 
 ## Future entries
 
-New articles should receive a dedicated illustration only after their content is finalized. The current WAF and AI-assisted security validation drafts are not part of the 43 published-entry image set yet. ROMULUS is already represented by the published pre-production sandbox article and must not be duplicated.
+New articles should receive a dedicated illustration only after their content is finalized. The WAF runtime modernization draft is retained under `journal-drafts/` pending reconciliation of the January 1 production observation. AI-assisted security validation is now an addendum to the existing engineering-planning article, not a standalone draft. ROMULUS is already represented by the published pre-production sandbox article and must not be duplicated.
