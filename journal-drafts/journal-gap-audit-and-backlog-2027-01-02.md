@@ -59,3 +59,18 @@ Routine package updates, contribution-counter maintenance, repository housekeepi
 4. Reconcile Windows telemetry values against its exact owner record.
 5. Finalize the complete illustration inventory only after new entries and article updates are settled.
 6. Publish through a reviewed site change, then validate index filtering, internal links, images, metadata and mobile layout.
+
+
+## Illustration work completed on the review branch
+
+The approved illustration approach has now been applied to the 43 currently published entries:
+
+- 43 distinct 16:9 SVG editorial illustrations were created under `assets/images/journal/`.
+- All 43 journal index cards now reference their own article-specific illustration; no thumbnail asset is shared between entries.
+- All 43 article pages now reference the matching illustration and descriptive alt text.
+- The existing ROMULUS technical architecture/acceptance diagram was preserved; its new editorial illustration is separate.
+- The disaster recovery article received a lead illustration in the article body where none previously existed.
+- Existing source-rendered/evidentiary diagrams were preserved rather than replaced with decorative art.
+- The live `main` branch is unchanged; the changes are held for review in PR #19.
+
+See [illustration system and image inventory](illustration-system-and-image-inventory.md). The two proposed article drafts (WAF and AI-assisted security validation) are not included in the 43-image set; add their illustrations only after the article text is accepted. The existing ROMULUS article is not to be duplicated.
