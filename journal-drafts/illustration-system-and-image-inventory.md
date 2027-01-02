@@ -1,40 +1,38 @@
-# Journal illustration system
+# Journal image system and inventory
 
-**Status:** Merged into `main` on January 2, 2027 (PR #19; merge commit `0ef21ef`). GitHub Pages live-render verification is not confirmed in this record.  
-**Scope:** 43 currently published journal entries.
+**Status:** Restored on branch `restore-approved-journal-photography-2027-01-02`; awaiting review and merge.  
+**Scope:** All 43 currently published journal entries.
 
-## Art direction
+## Decision
 
-The journal now uses original, article-specific vector illustrations rather than repeatedly reusing a small set of category thumbnails.
+The 43 flat-vector SVG illustrations introduced in PR #19 did not match the established photographic/editorial image direction visible in the journal. They have been removed from the replacement branch and the journal has been restored to the image references used immediately before that change.
 
-- Canvas: 1536 × 864 (16:9).
-- Format: SVG, scalable without raster blur.
-- Palette: charcoal and slate foundations, restrained amber highlights, muted teal, warm off-white.
-- Composition: one primary subject and a small number of supporting elements.
-- No embedded article titles, logos, hostnames, addresses, IPs, credentials or operational identifiers.
-- Each image has descriptive alternative text in both the index card and article page.
-- The same per-article asset is used by the journal index and its article page.
+This is a restoration of the previously established visual language, not a new image-generation project.
 
-## Evidence preservation
+## Implementation
 
-Decorative lead illustrations were replaced. Existing source-rendered diagrams and evidentiary figures were retained. The ROMULUS article now has a separate editorial illustration above its existing sanitized architecture/acceptance diagram. The disaster recovery article, which previously had no article-body lead image, now has one.
+- Restored all 43 journal index thumbnails to their original image references and alt text.
+- Restored each article's original lead figure, caption, and image reference where one existed.
+- Removed the added decorative lead figure from the disaster-recovery article, which did not previously have one.
+- Preserved source-rendered technical diagrams and evidence figures, including the pre-production sandbox acceptance diagram.
+- Retained the existing photographic/editorial assets, including the workstation, hardware-authentication and infrastructure imagery, and the dedicated sandbox diagram.
+- Deleted all 43 rejected `assets/images/journal/*.svg` files from the restoration branch.
+- No article body text, dates, URLs, or technical evidence was intentionally changed in this correction.
 
-## File naming
+## Visual direction
 
-Assets live under `assets/images/journal/` and use the matching article slug, for example:
+Continue using the established photographic/editorial assets already present in `assets/images/`: realistic technology environments, natural materials and lighting, warm restrained tones, and minimal supporting graphics. Use actual project evidence when it adds value. Avoid generic flat-vector scenes, synthetic dashboard mockups, decorative pseudo-architecture, and repetitive generated artwork.
 
-`assets/images/journal/building-a-pre-production-engineering-sandbox.svg`
+## Quality checks
 
-## Review and publication gates
+- 43/43 index rows point to the original pre-change image references.
+- All article lead figures were restored from the pre-change article versions; the disaster-recovery article has no invented lead image.
+- No index thumbnail references `assets/images/journal/*.svg`.
+- No article lead figure references `assets/images/journal/*.svg`.
+- All 43 rejected SVG assets are removed from the branch.
+- Existing source-rendered/evidentiary diagrams remain in place.
+- Browser-level review should confirm the deployed page after merge.
 
-- Confirmed 43/43 index rows point to a matching article-specific SVG asset.
-- Confirmed 43/43 article pages reference the corresponding illustration and include descriptive alt text.
-- Confirmed all 43 SVG files use the 1536×864 viewBox and include accessible title/description elements.
-- Confirmed the SVG set contains no remote asset references, script elements or inline event handlers.
-- Confirmed the existing journal CSS provides landscape image sizing and responsive thumbnail breakpoints for desktop, tablet and mobile layouts.
-- Preserved the existing technical architecture/acceptance figure in the ROMULUS article and other source-rendered evidence figures.
-- Browser-level visual inspection remains a post-deployment check; the current repository does not contain a GitHub Actions workflow for this journal site.
+## Future additions
 
-## Future entries
-
-New articles should receive a dedicated illustration only after their content is finalized. The WAF runtime modernization draft is retained under `journal-drafts/` pending reconciliation of the January 1 production observation. AI-assisted security validation is now an addendum to the existing engineering-planning article, not a standalone draft. ROMULUS is already represented by the published pre-production sandbox article and must not be duplicated.
+Only add new imagery when it improves the specific article. Prefer genuine, sanitized project photographs or existing editorial assets. If a new image is required, create it as a website asset through the normal repository workflow and review it in context before publishing. Do not generate a separate decorative image for every article merely to achieve uniqueness.

@@ -49,7 +49,7 @@ Routine package updates, contribution-counter maintenance, repository housekeepi
 - Do not turn test counts into broad security or compliance claims.
 - Keep internal identifiers in GitHub and the journal where useful; LinkedIn disclosure remains separately restricted by the owner's preference.
 - Preserve existing URLs and cross-links.
-- New journal artwork follows the approved consistent editorial illustration approach; existing technical diagrams and evidentiary screenshots remain intact.
+- Journal images follow the established photographic/editorial direction. Prefer existing approved assets or genuine, sanitized project photographs; do not create decorative vector artwork for every entry. Existing technical diagrams and evidentiary screenshots remain intact.
 
 ## Next sequence
 
@@ -60,16 +60,8 @@ Routine package updates, contribution-counter maintenance, repository housekeepi
 5. The 43-entry illustration rollout has been merged; complete a browser-level live-site check when the deployed GitHub Pages site is accessible. Structural link, SVG, alt-text and responsive CSS checks are complete.
 
 
-## Illustration work merged to main
+## Journal image correction in progress
 
-The approved illustration approach has now been applied to the 43 currently published entries and merged to `main` through [PR #19](https://github.com/scott-renny/scott-renny.github.io/pull/19) (merge commit `0ef21ef`):
+The flat-vector illustration set introduced by PR #19 did not match the established journal image style. The correction branch restores the original pre-change image references and captions across all 43 index cards and article lead figures, removes the 43 rejected SVG assets, and preserves technical/evidentiary figures. The disaster-recovery article's added decorative lead figure has been removed because it had no original article-body image. The correction is tracked in the current review branch; do not treat the flat-vector rollout as accepted.
 
-- 43 distinct 16:9 SVG editorial illustrations were created under `assets/images/journal/`.
-- All 43 journal index cards now reference their own article-specific illustration; no thumbnail asset is shared between entries.
-- All 43 article pages now reference the matching illustration and descriptive alt text.
-- The existing ROMULUS technical architecture/acceptance diagram was preserved; its new editorial illustration is separate.
-- The disaster recovery article received a lead illustration in the article body where none previously existed.
-- Existing source-rendered/evidentiary diagrams were preserved rather than replaced with decorative art.
-- The `main` branch now contains the rollout. The PR is merged; the site-level browser render check remains unconfirmed.
-
-See [illustration system and image inventory](illustration-system-and-image-inventory.md). The WAF article remains an unpublished draft pending verification of the January 1 production observation. AI-assisted security validation is an addendum to the existing engineering-planning article, not a separate draft. The existing ROMULUS article is not to be duplicated.
+See [journal image system and inventory](illustration-system-and-image-inventory.md).
