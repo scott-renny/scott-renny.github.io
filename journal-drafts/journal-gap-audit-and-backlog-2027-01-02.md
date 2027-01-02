@@ -11,7 +11,7 @@ The journal already covers workstation commissioning, endpoint monitoring, selec
 | Draft | Evidence basis | Publication condition |
 |---|---|---|
 | WAF runtime modernization | DARKSTAR-GRC WAF preparation/acceptance gates and owner-provided test records | Reconcile the 24-hour observation outcome and exact final test/benchmark artifacts. No full-capacity or enforcement claim. |
-| AI-assisted security validation methodology | DARKSTAR-LABS AI-assisted SOC plan and DARKSTAR-GRC assurance review | This would be a standalone expansion of the existing December 16–18 AI-assisted SOC planning addenda, not a first mention. Keep it a planning/methodology article; do not imply a completed penetration test or deployed autonomous platform. |
+**AI-assisted security validation is not a separate article.** A December 31 addendum has been added to the existing *Planning Engineering Projects Instead of Counting Labs* entry, extending its December 16–18 AI-assisted SOC planning history. This avoids duplicating the existing narrative while preserving the new operator-led, environment-wide validation decision.
 
 ## Existing article already covering ROMULUS
 
