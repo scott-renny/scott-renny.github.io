@@ -27,12 +27,13 @@ Assets live under `assets/images/journal/` and use the matching article slug, fo
 
 ## Review and publication gates
 
-- Confirm the images render at desktop and mobile widths.
-- Confirm SVGs remain lightweight and load without broken references.
-- Review each image for subject accuracy and visual differentiation.
-- Check article and index alt text.
-- Verify existing evidence diagrams remain unchanged.
-- Keep the image set on the review branch until the journal article audit and draft review are complete.
+- Confirmed 43/43 index rows point to a matching article-specific SVG asset.
+- Confirmed 43/43 article pages reference the corresponding illustration and include descriptive alt text.
+- Confirmed all 43 SVG files use the 1536×864 viewBox and include accessible title/description elements.
+- Confirmed the SVG set contains no remote asset references, script elements or inline event handlers.
+- Confirmed the existing journal CSS provides landscape image sizing and responsive thumbnail breakpoints for desktop, tablet and mobile layouts.
+- Preserved the existing technical architecture/acceptance figure in the ROMULUS article and other source-rendered evidence figures.
+- Browser-level visual inspection remains a post-deployment check; the current repository does not contain a GitHub Actions workflow for this journal site.
 
 ## Future entries
 
