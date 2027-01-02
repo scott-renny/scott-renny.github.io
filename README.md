@@ -1,88 +1,59 @@
-<div align="center">
+# Engineering, GRC and Risk Management Portfolio
 
-# Engineering Journal & Portfolio
-### Cybersecurity · Infrastructure · Automation
+**Cybersecurity · Infrastructure Engineering · Cloud Security · Technology Risk**
 
-![edition: public portfolio](https://img.shields.io/badge/edition-public%20portfolio-22d3ee?style=flat-square)
-![hosting: GitHub Pages](https://img.shields.io/badge/hosting-GitHub%20Pages-2563eb?style=flat-square)
+Source repository for [scott-renny.github.io](https://scott-renny.github.io), the public portfolio, engineering journal, dashboard, résumé and credentials pages.
 
-[Visit portfolio](https://scott-renny.github.io) · [Journal](https://scott-renny.github.io/journal/) · [License](LICENSE)
+The portfolio documents practical engineering work and the decisions behind it: what was built, what failed, how issues were investigated, what was changed, how results were validated and what remains unresolved. It distinguishes completed work from planned capabilities and does not claim formal compliance or assurance without evidence.
 
-</div>
+## Start here
 
-[Structure](#structure) · [Design system](#design-system) · [Maintenance](#maintenance) · [Latest project addition](#latest-project-addition)
+| Resource | Purpose |
+|---|---|
+| [Portfolio](https://scott-renny.github.io/) | Professional overview and selected engineering outcomes |
+| [Engineering dashboard](https://scott-renny.github.io/dashboard/) | Sanitized public status snapshot |
+| [Engineering journal](https://scott-renny.github.io/journal/) | Dated build records, investigations and lessons learned |
+| [Résumé](https://scott-renny.github.io/resume/) | Career experience and technical capabilities |
+| [Credentials and learning](https://scott-renny.github.io/certifications/) | Certifications, education and development roadmap |
+| [Governance showcase](https://scott-renny.github.io/governance/) | Public GRC methods and sanitized examples |
+| [DARKSTAR-LABS](https://github.com/scott-renny/darkstar-labs) | Authoritative catalogue for lab definitions, procedures and lab evidence |
+| [DARKSTAR-CLOUDS](https://github.com/scott-renny/darkstar-clouds) | Cloud engineering and local multi-cloud learning |
 
----
-
-Source for [scott-renny.github.io](https://scott-renny.github.io), my cybersecurity engineering journal and project portfolio.
-
-
-The site highlights evidence-backed projects, engineering journal entries, current learning, and links to the corresponding GitHub repositories.
-
-## Structure
+## Site structure
 
 - `index.html` — portfolio landing page
-- `assets/` — shared styles, scripts and vendored design system
-  - `assets/vendor/ucu/` — Unified Console UI (UCU) design tokens/components, vendored as static files (see `VENDORED.md` in that folder)
-  - `assets/css/style.css` — shared site chrome (header, hero, sections, cards) built on UCU tokens
-  - `assets/css/journal-app.css` — Journal-specific list/article styling, also built on UCU tokens
 - `dashboard/` — curated public project-status view
-- `journal/` — engineering journal entries
+- `journal/` — engineering journal articles
 - `projects/` — evidence-backed project case studies
-- `certifications/`, `resume/` — supporting pages
+- `certifications/` and `resume/` — career and learning pages
+- `governance/` — public GRC methodology and sanitized material
+- `assets/` — site styles, scripts, artwork and vendored design components
 
-## Design system
+## Publishing and evidence standards
 
-The public site now adds the approved **DARKSTAR** copper/neutral identity and editorial navigation through a local adapter. See [DARKSTAR design layer](docs/DARKSTAR.md) for theme behavior, accessibility, validation and rollback. The UCU vendor snapshot is retained unchanged.
+- Keep public writing accurate, direct and specific; avoid inflated claims and generic promotional language.
+- Do not publish current internal hostnames, private system identifiers, credentials, private addresses, device identifiers, raw logs, recovery material or sensitive operational records.
+- Keep private governance, risk registers, detailed operational evidence and personal information in their appropriate private repositories.
+- Link to a source repository only when the linked material is intended for public access and has been reviewed for disclosure.
+- Mark planned, in-development, tested and accepted work distinctly. A test result does not establish live production acceptance, independent recovery or formal control effectiveness unless the evidence covers that claim.
+- Preserve historical records and their dates. Correct current summaries without rewriting history or presenting old baselines as current.
+- Review the portfolio, dashboard, journal and related project README together when a material project status changes.
+- Verify internal links, responsive layout, accessibility basics and the GitHub Pages deployment after publication.
 
+## Current portfolio direction
 
-This site and the Cybersecurity Journal are visually built on the **Unified
-Console UI (UCU)** — the same shared design tokens and components used
-across the Cyber Operations Center dashboard family (Projects, Learning, AI
-Job Search, COC Hub, etc.). UCU is vendored here as static CSS/JS files
-(`assets/vendor/ucu/`) with no build-time or runtime dependency on the UCU
-repository, so this site stays independently deployable and free to host on
-GitHub Pages.
+The professional focus is Engineering, GRC and Risk Management, supported by practical cybersecurity, infrastructure and cloud engineering. The work uses a needs-driven approach: keep existing production systems maintained until replacements are commissioned and validated; prefer FOSS where practical; apply KISS; and retain human approval for consequential changes.
 
-Per UCU's own guidance for public-facing sites, the Portfolio and Journal
-reuse UCU tokens, typography, cards, buttons, badges and status indicators
-with the responsive DARKSTAR public header, theme toggle and accessible
-navigation. This is a static public site; private dashboard operational data
-and controls are excluded.
+DARKSTAR-LABS owns lab definitions, procedures, validation and lab evidence. Individual project repositories own their implementation, commissioning and operational records. DARKSTAR-GRC is the private source of record for governance and assurance. Public pages contain only reviewed, sanitized summaries.
 
-## Maintenance
+## Latest published engineering record
 
-Project status and technology claims should match the corresponding repository documentation. Links should point to published repositories or pages; unfinished downloads are described explicitly rather than exposed as placeholders.
+[Pre-production engineering sandbox](https://scott-renny.github.io/journal/building-a-pre-production-engineering-sandbox.html) — January 1, 2027. Restricted supervised-workload foundation acceptance recorded 17/17 stopped-state checks, dual-stack internal connectivity and automatic shutdown on tested runtime deviations. This is not unrestricted containment or disaster-recovery acceptance; live policy-loss, cold-start recovery and independent backup restoration remain unverified. See the [DARKSTAR-LABS evidence index](https://github.com/scott-renny/darkstar-labs/tree/main/docs/romulus).
 
-The public dashboard is a sanitized portfolio snapshot. Private project names, detailed execution queues, personal logistics and internal operational data remain in the private control dashboard.
+## Credentials and development
 
-## Latest project addition
+The credentials page and résumé are the authoritative public summaries of completed certifications, education and the current development roadmap. Do not infer exam readiness, certification status or credential verification from a planned learning item.
 
-[Pre-production engineering sandbox](https://scott-renny.github.io/journal/building-a-pre-production-engineering-sandbox.html) — December 31, 2026. Restricted supervised acceptance passed: 17/17 stopped-state checks, live dual-stack tests and automatic shutdown on tested runtime deviations. Recovery gates remain open; authoritative evidence is maintained in [DARKSTAR-LABS](https://github.com/scott-renny/darkstar-labs/tree/main/docs/romulus).
+## Licensing
 
-### Previous project addition
-
-[COC USB #2 — DFIR and Incident Response](https://scott-renny.github.io/projects/coc-usb2-dfir-toolkit.html) adds guided investigations, Python/PowerShell acquired-evidence workflows, case logs, verified handoff and controlled generated-log retention. Source edition and a build journal are published alongside the existing USB #1 project. Latest installation is read-back verified; 128 local tests passed. Real-evidence, GUI/live-query/lab acceptance remains scoped.
-
-## Latest certification milestone
-
-AWS Certified Cloud Practitioner (CLF-C02), passed October 24, 2026, is listed on the credentials page and résumé, with an exam journal entry linked from the homepage and journal index. No score, credential ID, expiry date or public verification URL is inferred. Add the official verification link when available.
-
-## Portfolio update standard
-
-The portfolio, engineering dashboard and journal are primary companion views. For each meaningful engineering or credential update, review all three for consistent status, evidence links and public-safe wording. Keep historical records intact; distinguish planned work from validated outcomes. Verify navigation and deployment after changes.
-
-## December 16 engineering planning update
-
-[Journal](https://scott-renny.github.io/journal/consolidating-darkstar-engineering-labs.html) and [workstreams](https://github.com/scott-renny/darkstar-labs/blob/main/docs/engineering-workstreams.md) document the consolidated learning plan. No new runtime acceptance is claimed.
-
-## December 17 OSINT case
-[Beyond the Connection](https://scott-renny.github.io/journal/beyond-the-connection.html) documents recruitment verification, evidence handling and case closure. Fraud remains unconfirmed.
-
-## December 17 planned AI-assisted SOC integration
-
-[Integration plan](https://github.com/scott-renny/darkstar-labs/blob/main/docs/ai-assisted-soc.md) consolidates existing security operations, automation and AI labs without adding IDs or claiming implementation. The dashboard, governance page and engineering-workstreams journal addendum reflect the planned status; no new project or live deployment.
-
-## December 18 engineering closeout
-
-[LT-01 maintenance and telemetry journal](https://scott-renny.github.io/journal/validating-darkstar-lt-01-monitoring.html), the public dashboard, portfolio, governance methodology and journal addenda now distinguish verified scoped endpoint results from formal assurance and recovery gates. DARKSTAR-LABS centrally owns the curriculum; owning repositories retain implementation and operating evidence. Hermes is retired as a standalone initiative; LT-01 becomes the Windows framework successor. Daedalus and n8n are retired as active choices; shutdown is not verified. [Kestra Core OSS assessment](https://github.com/scott-renny/darkstar-labs/blob/main/docs/automation-platform.md) supports planned Debian 13 minimal bare-metal AUTO-01; the private repository foundation exists. BISHOP is in owner-led development: the laptop build is complete and it is moving to MAIN-01 ([journal entry](https://scott-renny.github.io/journal/building-bishop.html)); HOST-01 is the planned Ubuntu Server 26.04.1 LTS bare-metal host for all shared homelab services and the entire centralized SOC/security, including future whole-environment AI SOC. The AI SOC product and integration remain unselected. The 212-file Hermes source migration is Git-tree verified in LT-01 (commit `42e8b5d6ad06e86237f4d96049a8d76455a7008d`); the separate successor commit `5014b4eaee40bff5a562884337d853fbab854561` passed [isolated Windows CI](https://github.com/scott-renny/darkstar-lt-01/actions/runs/50336524218): Pester 6.3.0: 382 passed, 0 failed, 0 skipped; 77 PowerShell files and 15 module manifests validated. The 381 historical test result is not counted as new regression evidence. No live endpoint deployment or formal assurance implied. No physical shutdown or platform deployment claimed. No raw logs or credentials are published.
+Site source and reusable assets are provided under the repository's [LICENSE](LICENSE), except where third-party notices or asset-specific terms state otherwise.
